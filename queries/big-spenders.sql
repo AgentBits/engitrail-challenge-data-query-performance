@@ -1,0 +1,1 @@
+-- Write the fast version of the big-spenders report here. The slow one is in src/reports.ts.
